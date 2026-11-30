@@ -70,7 +70,7 @@ This screenshot shows the project UI.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/saif-ul-rahman/RAG-Based-AI-Document-Assistant
 ```
 
 ### 2. Navigate to the Project Folder
