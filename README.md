@@ -76,7 +76,7 @@ git clone https://github.com/saif-ul-rahman/RAG-Based-AI-Document-Assistant
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd AI-Document-Assistant
+cd RAG-Based-AI-Document-Assistant
 ```
 
 ### 3. Create a Virtual Environment
